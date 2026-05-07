@@ -9,10 +9,12 @@ app.use(cors());
 app.use(express.json());
 
 const AuthRoutes = require("./routes/auth");
-const BlogsRoutes = require("./routes/jobs");
+const BlogsRoutes = require("./routes/blogs");
+const leaderboardRoutes = require('./routes/leaderboard')
 
 app.use("/api/v1/auth", AuthRoutes);
 app.use("/api/v1/blogs", BlogsRoutes);
+app.use("/api/leaderboard", leaderboardRoutes);
 
 const PORT = process.env.PORT || 8080;
 

@@ -6,7 +6,7 @@ const login = async (req, res) => {
   const { email, password } = req.body;
 
   if (!email || !password) {
-    res.status(401).json({ msg: "Please provide email, password" });
+    return res.status(401).json({ msg: "Please provide email, password" });
   }
 
 
